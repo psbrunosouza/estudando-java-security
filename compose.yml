@@ -1,0 +1,10 @@
+services:
+  db:
+    container_name: gestao_vagas_db
+    image: postgres:18-alpine3.23
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: admin
+      POSTGRES_DB: gestao_vagas
